@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Filter Palindrome</title>
+</head>
+<body>
+
+<h2>Filter Palindrome Array</h2>
+
+<button onclick="filterPalindrome()">Show Palindromes</button>
+
+<p id="result"></p>
+
+<script>
+function filterPalindrome() {
+    let arr = ["madam", "racecar", "apple", "level", "hello"];
+
+    let result = arr.filter(function(word) {
+        return word === word.split("").reverse().join("");
+    });
+
+    document.getElementById("result").innerHTML =
+        "Palindrome Array: " + result.join(", ");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Square and Cube Calculator</title>
+
+    <script>
+        function calculateSquare() {
+            let num = document.getElementById("number").value;
+
+            if (num === "") {
+                alert("Please enter a number.");
+                return;
+            }
+
+            let square = num * num;
+            alert("The square of " + num + " is " + square);
+        }
+
+        function calculateCube() {
+            let num = document.getElementById("number").value;
+
+            if (num === "") {
+                alert("Please enter a number.");
+                return;
+            }
+
+            let cube = num * num * num;
+            alert("The cube of " + num + " is " + cube);
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Square and Cube Calculator</h2>
+
+    <label>Enter a Number:</label>
+    <input type="number" id="number">
+
+    <br><br>
+
+    <button onclick="calculateSquare()">SQUARE</button>
+    <button onclick="calculateCube()">CUBE</button>
+
+</body>
+</html>

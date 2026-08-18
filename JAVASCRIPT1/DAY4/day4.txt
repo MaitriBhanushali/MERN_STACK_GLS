@@ -1,0 +1,29 @@
+how internal memory works in normal C language 
+like in Heap / Stack 
+
+array values ne tranform krva mate MAP  -- use thay chhe (optimize way )
+
+
+-------------------------------------------------------------------
+
+string - 
+let str = "hello" //string 
+let str1 = new String("hello world")//string object 
+
+// so many functions are available in string 
+
+//one another function of string is SPLIT 
+
+split - 
+hello wolrd welcome to GLS => ["hello","world", "welocme", "to","GLS"]
+
+//////////////  QUESTION /////////////////
+email string mathi  ek substring joie and e substring @ symbol pela nu 
+
+
+SO THE ANS IS 
+abc@gmail.com
+abc
+
+1. split("@")[0]
+2. slice(0 (str.search("@")))

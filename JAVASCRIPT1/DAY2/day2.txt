@@ -1,0 +1,94 @@
+parseInt() , parseFloat()
+
+"12.3" => 12.3
+"12" => 12
+
+if i want to go specifically with integer then i should go to use with parseInt function ()
+
+------------------
+confirm 
+alert 
+textbox
+
+-------------------
+lossly coupled vs strongly coupled
+var that allowes the dynamic values to store in the variable - its called loosly coupled
+var which allowes only static values means ex - int = int  - its called strongly coupld 
+python = dynamic 
+js = dynamic 
+
+datatype ----which values i can store in js in varibale 
+
+number 
+boolean 
+null 
+undefined 
+string 
+object (Array, String , Date, Math , Boolean , RegExpression etc....)
+
+in js if we have 
+
+-----------------
+
+block scope - means {curly bracket open close thay e }- 
+so we can use the purticular i or anything in that curly braces only 
+outside of that we cant use it 
+
+
+----------
+var is function scope 
+let is block scope 
+(we ll use this let only for most of the times because we will try that wgere we make our variable we use there only )
+
+
+functions 
+1. regular function
+2. function expression 
+3. arrow function
+
+
+-------------
+parameters have values which we called argument 
+here is 2 types of arguments 
+1.formal argument 
+2.actual argument 
+
+-------------
+
+if we want to use VAR  use  LET 
+if want to use FUNCTION use =>
+
+
+-------------
+
+OPERATORS 
+
+1.
+10/2 = 5
+10%2 = 0 
+2/10 = 0.2
+2%10 = 2
+
+2. 
+< > <= >= == === != !==
+
+3.= += -= *= etx 
+
+4.
+&& || !
+
+5. ternary (conditional) operators - ? :
+    let a = 1
+    let b = 3
+    a>b console.log(a) : console.log(b)
+    let c = a>b ? a:b
+
+6. ++, --
+
+7. nullish coealishing operator 
+
+8. typeof , instanceOf
+
+    let name = "maitri"
+    let userlogin = name 
+    console.log(`welcome ${userlogin}`)

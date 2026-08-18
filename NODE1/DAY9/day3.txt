@@ -1,0 +1,24 @@
+fs 
+fs with promise 
+stream 
+command line arguments 
+events 
+-------------------
+
+npm init --y (// this will install package.json file in system folder)
+
+npm i dotenv (// this will create node modules)
+
+-----------------------------------
+
+if ignore file is not there 
+run command 
+npm i (//will create node module with the dependencies mention in package.json file)
+
+------------------------------------
+by default all functions run assynchronus so it will return "promise" only 
+
+
+------------------------------------
+
+stream & buffer 

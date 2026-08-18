@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even or Odd</title>
+
+    <script>
+        function checkEvenOdd() {
+            let output = "";
+
+            for (let i = 1; i <= 15; i++) {
+                if (i % 2 == 0) {
+                    output += i + " is even<br>";
+                } else {
+                    output += i + " is odd<br>";
+                }
+            }
+
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Even or Odd Numbers (1 to 15)</h2>
+
+    <button onclick="checkEvenOdd()">Show Result</button>
+
+    <br><br>
+
+    <div id="result"></div>
+
+</body>
+</html>

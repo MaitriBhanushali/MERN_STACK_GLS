@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area and Circumference of Circle</title>
+
+    <script>
+        function calculate() {
+            const PI = 3.14;
+
+            let radius = parseFloat(document.getElementById("radius").value);
+
+            if (isNaN(radius) || radius < 0) {
+                alert("Please enter a valid radius.");
+                return;
+            }
+
+            let area = PI * radius * radius;
+            let circumference = 2 * PI * radius;
+
+            document.getElementById("result").innerHTML =
+                "<b>Area of Circle:</b> " + area.toFixed(2) +
+                "<br><b>Circumference of Circle:</b> " + circumference.toFixed(2);
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            width: 350px;
+            margin: auto;
+            border: 2px solid black;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 200px;
+            padding: 8px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Area and Circumference of Circle</h2>
+
+    <label>Enter Radius:</label><br>
+    <input type="number" id="radius" placeholder="Enter Radius"><br>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div id="result"></div>
+</div>
+
+</body>
+</html>

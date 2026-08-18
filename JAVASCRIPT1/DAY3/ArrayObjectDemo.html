@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button type = "button" onclick="arrayES6Fun('map')">map</button>
+    <button type = "button" onclick="arrayES6Fun('filter')">filter</button>
+    <button type = "button" onclick="arrayES6Fun('find')">find</button>
+    <button type = "button" onclick="arrayES6Fun('findindex')">findindex</button>
+    <button type = "button" onclick="arrayES6Fun('reduce')">reduce</button>
+    <p id="result"></p>
+    <script>
+        let arr = [2,3,4,5,6,8]
+        console.log(arr);
+        let arrayES6Fun = (arg) => {
+            let res = document.getElementById("result")
+            if(arg == "foreach"){
+                arr.forEach((val, index)=>{
+                    res.innerHTML += `Index= ${index} and value = ${val}<BR>`
+                })
+            }
+            else if(arg=="map"){
+                // let arr1 = arr1.map((val,i)=>{return val*2})
+                // let arr1 = arr1.map((val,i)=>{return val*2})
+                // let arr1 = arr.map((val, i)=> `<h1>${val*2}</h1>`)
+                let arr1 = arr.map((val,i)=>Math.sqrt(val))
+
+                res.innerHTML = `${arr} <br> ${arr}`
+
+            }
+            else if(arg=="filter"){
+                // let arr1 = arr.filter((val, i)=> val > 2)
+                let arr1 = arr.filter((al, i)=>val != 5)
+                res.innerHTML=arr1
+            }
+            else if(arg=="find"){
+                res.innerHTML = arr.find((val)=>val==3)
+            }
+            else if(arg=="findindex"){
+                res.innerHTML = arr.findIndex((val)=>val==13)
+            }
+            else if(arg=="reduce"){
+                let total = arr.reduce((prev,curr)=>{return prev+curr})
+                res.innerHTML = `${arr} and total = ${total}`
+            }
+        }
+    </script>
+</body>
+</html>
+

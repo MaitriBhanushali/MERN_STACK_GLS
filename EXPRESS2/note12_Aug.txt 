@@ -1,0 +1,38 @@
+APIs - postman , thunder client
+
+node_modules
+routes(product.js, user.js etc..)
+.env
+gitignore
+app.js
+package.json
+package-lock.jsonserver.js 
+
+
+//1.
+
+pm init -y
+
+
+//2.
+
+npm install express mongoose dotenv cors bcryptjs jsonwebtoken
+
+//3.
+
+npm i nodemon
+
+//4.
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx nodemon server.js"
+  },
+
+  (go to pacakge.json file and make the changes in script like this at start)
+===================
+
+
+
+
+

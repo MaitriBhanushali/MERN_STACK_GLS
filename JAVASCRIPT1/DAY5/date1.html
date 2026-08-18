@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type = "date" id="mydate">
+    <button type = "button" onclick = "fetchDate()">FetchDate</button>
+    <p id = "data" style="color: red"></p>
+    <script>
+        // <!-- let today = new Date()
+        // document.write(`${today}<br>`)
+        // document.write(`${today.getFullYear()}<br>`)
+        // document.write(`${today.getmonth()}<br>`)
+        // today.setMonth(11)
+        // document.write(`${today}<br>`) -->
+        document.write(`${today.toISOString()}<br>`)
+
+        document.getElementById("mydate").min = new Date().toISOString().split("T")[0]
+
+            let fetchDate = ()=>{
+                let data = document.getElementById("data")
+                data.innerHTML = document.getElementById("mydate").value
+            }
+
+            
+    </script>
+</body>
+</html>

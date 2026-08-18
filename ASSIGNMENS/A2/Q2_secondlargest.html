@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Second Largest Number</title>
+</head>
+<body>
+
+<h2>Second Largest Number</h2>
+
+<button onclick="findSecondLargest()">Find</button>
+
+<p id="result"></p>
+
+<script>
+function secondLargest(arr) {
+    arr.sort(function(a, b) {
+        return b - a;
+    });
+    return arr[1];
+}
+
+function findSecondLargest() {
+    let arr = [10, 20, 40, 50, 30];
+
+    document.getElementById("result").innerHTML =
+        "Second Largest Number: " + secondLargest(arr);
+}
+</script>
+
+</body>
+</html>

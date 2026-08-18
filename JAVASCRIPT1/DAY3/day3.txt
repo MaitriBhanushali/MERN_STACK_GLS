@@ -1,0 +1,52 @@
+what is the difference between js and java ?(most asked question in interview)
+----------------------------------------
+
+100% pure object oriented programming language - "SMALLTALK"
+
+-----------------------------------------
+what IS class ? 
+what is object ?
+(with example with all the topics like 'ABSTRACTION , INHERITANCE , INCAPSULATION, POLYMORPHISM'---- EX should coer all this topics)
+-----------------------------------------
+
+what is the difference between object based language and object oriented language?
+
+---------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------
+in java script everything is an object ,, including  function , array , etc
+ Object -> built in (Array, String , Math, Date, Boolean, Regexp, Number)
+            (functions - camlecase)
+            (variable - small)
+            (object - Initcap)
+        -> userdifined
+
+
+functions -> 
+
+array -> staticly type (same type of data 's collection)
+        dynamic type (anytype of data we can store)
+
+        completely depends on lnguage which we are using 
+
+EX - 
+let arr = [2,3,4,5,6 , 'rhere', true , 2.3]
+
+let arr1 = new Array(3,2,3,4,5,6)
+
+new keyword how uit work internally ????
+
+CONSTRUCTOR
+
+
+-----------------------------------------------------
+
+
+    functions 
+    --------
+
+    -> foreach, map , filter, find , findindex , reduce
+    -> callback function ------??????????
+
+------------------------------------------------------
+
+modern javascript - official documentation of js 

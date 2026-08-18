@@ -1,0 +1,10 @@
+-----------------------BACKEND----------------------
+
+npm init -y
+
+npm install express mongoose dotenv cors
+
+npm i nodemon
+
+CREATE .env file
+

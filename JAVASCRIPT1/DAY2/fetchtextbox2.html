@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CALCULATOR</h1>
+    <label for="num1">Num1</label>
+    <input type="text" id = "num1"> <br/>
+    <label for="num2">Num1</label>
+    <input type="text" id = "num2"> <br/>
+    <button type="button" onclick="addNum()">+</button>
+    <div id="result">Result  <b> of num1 and num2 </b></div>
+    <script>
+        function addNum(){
+            let num1 = parseInt(document.getElementById("num1").value)
+            let num2 = Number(document.getElementById("num2").value)
+            // alert(num1+num2)
+            // console.log(document.getElementsById("result").innerHTML)
+            // Addition of num1 and num2 is num1+num2
+            document.getElementById("result").innerHTML= `Addition of ${num1} and ${num2} is ${num1+num2}`
+        }
+    </script>
+    
+
+</body>
+</html>

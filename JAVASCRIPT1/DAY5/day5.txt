@@ -1,0 +1,23 @@
+iso - International Organization for Standardization
+
+UTC time 
+4:23 am
+Friday, 10 July 2026
+Time in Coordinated Universal Time
+
+search about cookies ????
+
+
+regular expressions
+
+rest parameter - grouping in the form of arrray object (...)
+spread  - split array or object into indi (...)
+if are before any array name or object name 
+
+????
+date object ----18years validation if you want to login 
+
+
+//bootstrap & tailwind.css 
+
+get vs. post

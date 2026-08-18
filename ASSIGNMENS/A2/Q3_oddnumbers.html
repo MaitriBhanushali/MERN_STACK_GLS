@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generate Odd Numbers</title>
+</head>
+<body>
+
+<h2>Generate First N Odd Numbers</h2>
+
+Enter N:
+<input type="number" id="num">
+
+<button onclick="showOddNumbers()">Generate</button>
+
+<p id="result"></p>
+
+<script>
+function generateOddNumbers(n) {
+    let arr = [];
+    let odd = 1;
+
+    for (let i = 0; i < n; i++) {
+        arr.push(odd);
+        odd += 2;
+    }
+
+    return arr;
+}
+
+function showOddNumbers() {
+    let n = parseInt(document.getElementById("num").value);
+
+    document.getElementById("result").innerHTML =
+        generateOddNumbers(n).join(", ");
+}
+</script>
+
+</body>
+</html>

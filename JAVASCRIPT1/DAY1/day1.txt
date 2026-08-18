@@ -1,0 +1,16 @@
+js is object based scripting language 
+
+TASK 
+button - click - want to display alert msg 
+window.alert() or alert()
+
+window.confirm() or confirm() => ok(true) and cancle(false)
+type = button , submit , reset buttons 
+
+
+
+command to run nodejs:
+node filename.js
+
+to call the js file in html file
+<script src="event.js"></script>

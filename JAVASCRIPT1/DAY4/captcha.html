@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body onload="generateCaptcha()">
+
+    <button type="button" id="btn"></button>
+    <input type="text" id="cap"><br>
+
+    <button type="button" id="btn1">Check Captcha</button><br>
+
+    <div id="checkcaptcha"></div>
+
+    <script>
+
+        // document.write(Math.random()); //0 to 1
+        //document.write(Math.random()*10); //0 to 10 vcche
+        //document.write(Math.floor(Math.random()*10+1)); //floor function
+        //document.write(Math.ceil(Math.random()*10+1)); //ceil function
+
+        let captchaval = document.getElementById("btn");
+        let result = document.getElementById("checkcaptcha");
+
+        function generateCaptcha() {
+
+            let data = "";
+
+            for (let i = 1; i < 4; i++) {
+                data += `${Math.floor(Math.random() * 10)}`;
+            }
+
+            let str =
+                "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+            for (let i = 1; i < 4; i++) {
+                data += `${str.charAt(Math.floor(Math.random() * str.length))}`;
+            }
+
+            captchaval.innerHTML = data;
+        }
+
+        function checkCaptcha() {
+
+            let userCaptcha = document.getElementById("cap").value;
+
+            if (userCaptcha == captchaval.innerHTML) {
+                result.innerHTML = "Captcha Matched";
+            }
+            else {
+                result.innerHTML = "Invalid Captcha";
+            }
+
+        }
+
+        document.getElementById("btn1").addEventListener("click", checkCaptcha);
+
+    </script>
+
+</body>
+</html>
